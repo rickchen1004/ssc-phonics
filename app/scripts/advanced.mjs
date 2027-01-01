@@ -123,6 +123,38 @@ await b.size(375, 667); await b.ev('localStorage.clear()'); await enter('short-a
 await b.size(320, 568); await enter('long-mix'); await typeWord('barbecuexx'); await check('320 長字');
 if (await b.ev(`document.querySelector('.typed').getBoundingClientRect().height > 50`)) problems.push('320 長字折行'); await b.shot('adv-q-320');
 await b.ev(`document.documentElement.classList.add('zhuyin')`); await sleep(300); console.log('zhuyin 320 overflow x/y', await over()); await b.shot('adv-zy');
+/* 一般挑戰的刪除鍵：拼整個字的題目打錯可以改，單一字母的題目沒有刪除鍵 */
+await b.size(375, 667);
+for (const id of ids) {
+  await b.go(`${APP}#lesson/${id}`, 300);
+  await b.ev(`window.__played.splice(0); document.querySelectorAll('#tabs button')[2].click()`); await sleep(80);
+  let tested = false;
+  for (let n = 0; n < 5; n++) {
+    const w = await word();
+    const holes = await b.ev(`[...document.querySelector('#q #ans').childNodes].flatMap((c, i) => c.classList?.contains('slot') ? [i] : [])`);
+    const choose = await b.ev(`!!document.querySelector('#k.two, #k.five, #k.n2, #k.n3, #k.n4')`);
+    const hasErase = await b.ev(`!!document.querySelector('#k .erase')`);
+    if (!choose && hasErase !== holes.length > 1) problems.push(`${id} 刪除鍵 ${hasErase} 但空格 ${holes.length}`);
+    if (choose) {
+      const count = await b.ev(`document.querySelectorAll('#k button').length`);
+      for (let i = 0; i < count && !(await b.ev(`!!document.querySelector('.card.yes')`)); i++) { await b.ev(`document.querySelectorAll('#k button')[${i}]?.click()`); await sleep(20); }
+    } else {
+      if (hasErase) {
+        tested = true;
+        await check(`${id} 有刪除鍵`);
+        if (id === 'long-a') await b.shot('erase');
+        const wrong = await b.ev(`[...document.querySelectorAll('#k button:not(.erase)')].map((x) => x.textContent).find((l) => l !== ${JSON.stringify(w[holes[0]])})`);
+        await click(wrong);
+        await b.ev(`document.querySelector('#k .erase').click()`); await sleep(30);
+        if (await b.ev(`[...document.querySelectorAll('#ans .slot')].some((x) => x.textContent.trim())`)) problems.push(`${id} 刪不掉`);
+      }
+      for (const h of holes) await click(w[h]);
+    }
+    if (!(await b.ev(`!!document.querySelector('.card.yes')`))) { problems.push(`${id} 改完仍答不出 ${w}`); break; }
+    await b.ev(`window.__played.splice(0); document.querySelector('#n button').click()`); await sleep(30);
+  }
+  console.log(id, 'erase tested', tested);
+}
 console.log('problems', problems, problems.length, '| errors', b.errors.filter((e) => !String(e).includes('chrome-extension')).slice(0, 3));
 b.close();
 process.exit(problems.length ? 1 : 0);

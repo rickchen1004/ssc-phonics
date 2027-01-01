@@ -34,6 +34,9 @@ export function QuestionView({ lesson, q, typeKeys, say, error, message, onSolve
     if (q.replay) say(q.word);
   };
 
+  /* 刪掉最後一個字母；答錯後格子是滿的，也可以只改最後幾個 */
+  const erase = () => setTurn({ ...turn, typed: turn.typed.slice(0, -1), shake: false });
+
   const choose = (choice: string) => {
     if (q.mode !== 'choose') return;
     if (choice === q.answer) return solve();
@@ -84,7 +87,11 @@ export function QuestionView({ lesson, q, typeKeys, say, error, message, onSolve
       {!turn.solved && (
         <div className={keyClass} id="k">
           {q.mode === 'type'
-            ? typeKeys.map((l, i) => <button key={l} type="button" style={tile(i)} onClick={() => type(l)}>{l}</button>)
+            ? <>
+              {typeKeys.map((l, i) => <button key={l} type="button" style={tile(i)} onClick={() => type(l)}>{l}</button>)}
+              {/* 只缺一個字母時按下就判定，不需要刪除 */}
+              {q.holes.length > 1 && <button type="button" className="erase" aria-label="刪除一個字母" disabled={!turn.typed.length} onClick={erase}>⌫</button>}
+            </>
             : q.choices.map((c, i) => (
               <button key={c} type="button" disabled={turn.tried.includes(c)} onClick={() => choose(c)}
                 style={tile(q.layout === 'pair' ? i * 3 : q.layout === 'pat' ? i * 2 : i)}>

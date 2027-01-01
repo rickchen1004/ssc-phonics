@@ -104,3 +104,5 @@ html body .lesson-root #view.challenge .keys button{box-shadow:0 3px 0 var(--cc,
   .lesson-root .done svg.mascot{width:68px;height:68px}
   .lesson-root .done h2{font-size:1.2rem}
 }
+html body .lesson-root #view.challenge .keys button.erase{grid-column:span 2;--cc:var(--c2);background:var(--c2);color:#2f342a}
+html body .lesson-root #view.challenge .keys button.erase:disabled{opacity:.4}
