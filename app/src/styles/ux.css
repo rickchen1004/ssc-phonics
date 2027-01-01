@@ -1,0 +1,38 @@
+/*
+ * 使用體驗調整（依 ui-ux-pro-max 檢查結果），最後載入以蓋過前面的樣式。
+ * 觸控按鈕至少 44px；課程區高度 450px 以下（320px 手機）退到 40px 以免要捲動。
+ * 文字至少 14px。
+ */
+html body .lesson-root #tabs button,
+html body .lesson-root #view .keys:not(.two) button,
+html body .lesson-root #view .words button{min-height:44px}
+html body .book .zybtn,
+html body .book .head .btn,
+html body .book .bar .btn{min-height:44px;min-width:44px}
+html body .lesson-root #view .kk{font-size:.9rem}
+html body .lesson-root #view .rules{font-size:.875rem}
+html body .book .ch h3 small{font-size:.875rem}
+html body .book .head h2 small{color:#fff9ec}
+
+/* 課程頂欄：窄螢幕讓課名排成一行 */
+.bar h2{font-size:clamp(.9rem,4.3vw,1.1rem);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:420px){
+  html body .book .bar{gap:.35rem;padding-left:.8rem;padding-right:.5rem}
+  .bar .backlabel{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  html body .book .bar .btn{padding:0 .5rem}
+  .bar .mark{height:40px}
+}
+h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
+
+@container lesson (max-height:450px){
+  html body .lesson-root #tabs button,
+  html body .lesson-root #view .keys:not(.two) button,
+  html body .lesson-root #view .words button{min-height:40px}
+}
+html body .book #cover .zybtn{min-height:44px;min-width:44px}
+/* 短母音 320px：子音鍵排兩列時收緊間距 */
+@container lesson (max-height:450px){html body .lesson-root.short #view.build{gap:6px;padding-top:6px}}
+@media(max-width:360px){html body .book .foot #finish{font-size:.9rem}html body .book .foot #finish .ic{display:none}}
+/* 注音模式：課名不截斷，可以換行；小手機的分頁按鈕拿掉數字 */
+html.zhuyin .bar h2{white-space:normal;overflow:visible;line-height:1.5}
+@media(max-width:360px){html.zhuyin .book .lesson-root #tabs button b{display:none}}

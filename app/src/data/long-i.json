@@ -1,0 +1,394 @@
+{
+ "id": "long-i",
+ "title": "長母音 i [aɪ]",
+ "kind": "long",
+ "coach": "長音 i 唸 <b>[aɪ]</b>，像注音「ㄞ」。<br>點卡片，聽三種拼法！",
+ "words": [
+  {
+   "word": "kite",
+   "zh": "風箏",
+   "emoji": "🪁",
+   "phon": "kaɪt",
+   "parts": [
+    "k",
+    "i",
+    "t",
+    "e"
+   ],
+   "audio": "long-i/kite.mp3"
+  },
+  {
+   "word": "five",
+   "zh": "五",
+   "emoji": "5️⃣",
+   "phon": "faɪv",
+   "parts": [
+    "f",
+    "i",
+    "v",
+    "e"
+   ],
+   "audio": "long-i/five.mp3"
+  },
+  {
+   "word": "nine",
+   "zh": "九",
+   "emoji": "9️⃣",
+   "phon": "naɪn",
+   "parts": [
+    "n",
+    "i",
+    "n",
+    "e"
+   ],
+   "audio": "long-i/nine.mp3"
+  },
+  {
+   "word": "rice",
+   "zh": "米飯",
+   "emoji": "🍚",
+   "phon": "raɪs",
+   "parts": [
+    "r",
+    "i",
+    "c",
+    "e"
+   ],
+   "audio": "long-i/rice.mp3"
+  },
+  {
+   "word": "ride",
+   "zh": "騎、乘",
+   "emoji": "🚴",
+   "phon": "raɪd",
+   "parts": [
+    "r",
+    "i",
+    "d",
+    "e"
+   ],
+   "audio": "long-i/ride.mp3"
+  },
+  {
+   "word": "line",
+   "zh": "線",
+   "emoji": "➖",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"line\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 50L56 14\" stroke=\"#c8913f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><circle cx=\"8\" cy=\"50\" r=\"4\" fill=\"currentColor\"/><circle cx=\"56\" cy=\"14\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "phon": "laɪn",
+   "parts": [
+    "l",
+    "i",
+    "n",
+    "e"
+   ],
+   "audio": "long-i/line.mp3"
+  },
+  {
+   "word": "time",
+   "zh": "時間",
+   "emoji": "⏰",
+   "phon": "taɪm",
+   "parts": [
+    "t",
+    "i",
+    "m",
+    "e"
+   ],
+   "audio": "long-i/time.mp3"
+  },
+  {
+   "word": "smile",
+   "zh": "微笑",
+   "emoji": "😊",
+   "phon": "smaɪl",
+   "parts": [
+    "sm",
+    "i",
+    "l",
+    "e"
+   ],
+   "audio": "long-i/smile.mp3"
+  },
+  {
+   "word": "pie",
+   "zh": "派",
+   "emoji": "🥧",
+   "phon": "paɪ",
+   "parts": [
+    "p",
+    "ie",
+    "",
+    ""
+   ],
+   "audio": "long-i/pie.mp3"
+  },
+  {
+   "word": "tie",
+   "zh": "領帶；綁",
+   "emoji": "👔",
+   "phon": "taɪ",
+   "parts": [
+    "t",
+    "ie",
+    "",
+    ""
+   ],
+   "audio": "long-i/tie.mp3"
+  },
+  {
+   "word": "lie",
+   "zh": "躺；說謊",
+   "emoji": "🛌",
+   "phon": "laɪ",
+   "parts": [
+    "l",
+    "ie",
+    "",
+    ""
+   ],
+   "audio": "long-i/lie.mp3"
+  },
+  {
+   "word": "night",
+   "zh": "夜晚",
+   "emoji": "🌙",
+   "phon": "naɪt",
+   "parts": [
+    "n",
+    "igh",
+    "t",
+    ""
+   ],
+   "audio": "long-i/night.mp3"
+  },
+  {
+   "word": "light",
+   "zh": "燈；光",
+   "emoji": "💡",
+   "phon": "laɪt",
+   "parts": [
+    "l",
+    "igh",
+    "t",
+    ""
+   ],
+   "audio": "long-i/light.mp3"
+  },
+  {
+   "word": "high",
+   "zh": "高的",
+   "emoji": "⬆",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"high\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 58V44h12v14\" fill=\"#cbd5e1\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 58V10h14v48\" fill=\"#e5a857\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 40V14M49 20l5-7 5 7\" stroke=\"#c8913f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+   "phon": "haɪ",
+   "parts": [
+    "h",
+    "igh",
+    "",
+    ""
+   ],
+   "audio": "long-i/high.mp3"
+  },
+  {
+   "word": "right",
+   "zh": "右邊；對的",
+   "emoji": "➡",
+   "phon": "raɪt",
+   "parts": [
+    "r",
+    "igh",
+    "t",
+    ""
+   ],
+   "audio": "long-i/right.mp3"
+  },
+  {
+   "word": "fight",
+   "zh": "打架",
+   "emoji": "🥊",
+   "phon": "faɪt",
+   "parts": [
+    "f",
+    "igh",
+    "t",
+    ""
+   ],
+   "audio": "long-i/fight.mp3"
+  },
+  {
+   "word": "sight",
+   "zh": "視力；景象",
+   "emoji": "👀",
+   "phon": "saɪt",
+   "parts": [
+    "s",
+    "igh",
+    "t",
+    ""
+   ],
+   "audio": "long-i/sight.mp3"
+  },
+  {
+   "word": "file",
+   "zh": "檔案",
+   "emoji": "📁",
+   "phon": "faɪl",
+   "parts": [
+    "f",
+    "i",
+    "l",
+    "e"
+   ],
+   "audio": "long-i/file.mp3"
+  },
+  {
+   "word": "sit",
+   "zh": "坐",
+   "emoji": "🪑",
+   "phon": "sɪt",
+   "parts": [
+    "s",
+    "i",
+    "t",
+    ""
+   ],
+   "audio": "short-i/sit.mp3"
+  },
+  {
+   "word": "fill",
+   "zh": "裝滿",
+   "emoji": "🫗",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"fill\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 22h28l-4 34H22z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 36h24l-3 20H23z\" fill=\"#60a5fa\"/><path d=\"M32 4v24M25 21l7 8 7-8\" stroke=\"#c8913f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+   "phon": "fɪl",
+   "parts": [
+    "f",
+    "i",
+    "ll",
+    ""
+   ],
+   "audio": "long-i/fill.mp3"
+  },
+  {
+   "word": "fit",
+   "zh": "適合",
+   "emoji": "👌",
+   "phon": "fɪt",
+   "parts": [
+    "f",
+    "i",
+    "t",
+    ""
+   ],
+   "audio": "long-i/fit.mp3"
+  },
+  {
+   "word": "will",
+   "zh": "將會",
+   "emoji": "🔜",
+   "phon": "wɪl",
+   "parts": [
+    "w",
+    "i",
+    "ll",
+    ""
+   ],
+   "audio": "long-i/will.mp3"
+  },
+  {
+   "word": "lick",
+   "zh": "舔",
+   "emoji": "👅",
+   "phon": "lɪk",
+   "parts": [
+    "l",
+    "i",
+    "ck",
+    ""
+   ],
+   "audio": "long-i/lick.mp3"
+  },
+  {
+   "word": "while",
+   "zh": "當…的時候",
+   "emoji": "⏳",
+   "phon": "waɪl",
+   "parts": [
+    "wh",
+    "i",
+    "l",
+    "e"
+   ],
+   "audio": "long-i/while.mp3"
+  },
+  {
+   "word": "like",
+   "zh": "喜歡",
+   "emoji": "👍",
+   "phon": "laɪk",
+   "parts": [
+    "l",
+    "i",
+    "k",
+    "e"
+   ],
+   "audio": "long-i/like.mp3"
+  }
+ ],
+ "vowels": [
+  "e",
+  "i",
+  "g",
+  "h"
+ ],
+ "pats": [
+  [
+   "i_e",
+   "最後的 e 不發音",
+   "kite"
+  ],
+  [
+   "ie",
+   "常在字的最後",
+   "pie"
+  ],
+  [
+   "igh",
+   "gh 不發音",
+   "light"
+  ]
+ ],
+ "pat": {
+  "kite": "i_e",
+  "five": "i_e",
+  "nine": "i_e",
+  "rice": "i_e",
+  "ride": "i_e",
+  "line": "i_e",
+  "time": "i_e",
+  "smile": "i_e",
+  "pie": "ie",
+  "tie": "ie",
+  "lie": "ie",
+  "night": "igh",
+  "light": "igh",
+  "high": "igh",
+  "right": "igh",
+  "fight": "igh",
+  "sight": "igh",
+  "file": "i_e"
+ },
+ "shorts": [
+  "sit",
+  "fill",
+  "fit",
+  "will",
+  "lick"
+ ],
+ "pairs": {
+  "sit": "sight",
+  "fill": "file",
+  "fit": "fight",
+  "will": "while",
+  "lick": "like"
+ },
+ "bySound": {}
+}

@@ -1,0 +1,239 @@
+{
+ "id": "short-u",
+ "title": "短母音 u [ʌ]",
+ "kind": "short",
+ "vowel": "u",
+ "coach": "嘴巴微微張開，放輕鬆，短短地唸。<br>點卡片，聽中間的 <b>u</b>！",
+ "words": [
+  {
+   "word": "bug",
+   "zh": "蟲子",
+   "emoji": "🐛",
+   "phon": "bʌg",
+   "parts": [
+    "b",
+    "u",
+    "g",
+    ""
+   ],
+   "audio": "short-u/bug.mp3"
+  },
+  {
+   "word": "bun",
+   "zh": "小圓麵包",
+   "emoji": "🍞",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"bun\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 40c0-16 10-24 24-24s24 8 24 24c0 8-6 10-24 10S8 48 8 40z\" fill=\"#e5a857\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 26l4 6M32 23v7M44 26l-4 6\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "phon": "bʌn",
+   "parts": [
+    "b",
+    "u",
+    "n",
+    ""
+   ],
+   "audio": "short-u/bun.mp3"
+  },
+  {
+   "word": "bus",
+   "zh": "公車",
+   "emoji": "🚌",
+   "phon": "bʌs",
+   "parts": [
+    "b",
+    "u",
+    "s",
+    ""
+   ],
+   "audio": "short-u/bus.mp3"
+  },
+  {
+   "word": "but",
+   "zh": "但是",
+   "emoji": "↪",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"but\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 48h22c14 0 6-30 22-30\" stroke=\"#c8913f\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M46 10l10 8-10 8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 48h20\" stroke=\"#cbd5e1\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"3 9\"/></svg>",
+   "phon": "bʌt",
+   "parts": [
+    "b",
+    "u",
+    "t",
+    ""
+   ],
+   "audio": "short-u/but.mp3"
+  },
+  {
+   "word": "cup",
+   "zh": "杯子",
+   "emoji": "🥤",
+   "phon": "kʌp",
+   "parts": [
+    "c",
+    "u",
+    "p",
+    ""
+   ],
+   "audio": "short-u/cup.mp3"
+  },
+  {
+   "word": "cut",
+   "zh": "剪、切",
+   "emoji": "✂️",
+   "phon": "kʌt",
+   "parts": [
+    "c",
+    "u",
+    "t",
+    ""
+   ],
+   "audio": "short-u/cut.mp3"
+  },
+  {
+   "word": "fun",
+   "zh": "樂趣",
+   "emoji": "🎉",
+   "phon": "fʌn",
+   "parts": [
+    "f",
+    "u",
+    "n",
+    ""
+   ],
+   "audio": "short-u/fun.mp3"
+  },
+  {
+   "word": "mud",
+   "zh": "泥巴",
+   "emoji": "🟤",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"mud\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 46c0-6 8-6 12-10s10-2 14 0 12-2 16 4 12 4 10 10-14 8-26 8S6 54 6 46z\" fill=\"#8b5e3c\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"16\" cy=\"24\" r=\"4\" fill=\"#8b5e3c\"/><circle cx=\"34\" cy=\"16\" r=\"5\" fill=\"#8b5e3c\"/><circle cx=\"50\" cy=\"26\" r=\"3\" fill=\"#8b5e3c\"/></svg>",
+   "phon": "mʌd",
+   "parts": [
+    "m",
+    "u",
+    "d",
+    ""
+   ],
+   "audio": "short-u/mud.mp3"
+  },
+  {
+   "word": "run",
+   "zh": "跑",
+   "emoji": "🏃",
+   "phon": "rʌn",
+   "parts": [
+    "r",
+    "u",
+    "n",
+    ""
+   ],
+   "audio": "short-u/run.mp3"
+  },
+  {
+   "word": "sun",
+   "zh": "太陽",
+   "emoji": "☀️",
+   "phon": "sʌn",
+   "parts": [
+    "s",
+    "u",
+    "n",
+    ""
+   ],
+   "audio": "short-u/sun.mp3"
+  },
+  {
+   "word": "hug",
+   "zh": "擁抱",
+   "emoji": "🤗",
+   "phon": "hʌg",
+   "parts": [
+    "h",
+    "u",
+    "g",
+    ""
+   ],
+   "audio": "short-u/hug.mp3"
+  },
+  {
+   "word": "nut",
+   "zh": "堅果",
+   "emoji": "🥜",
+   "phon": "nʌt",
+   "parts": [
+    "n",
+    "u",
+    "t",
+    ""
+   ],
+   "audio": "short-u/nut.mp3"
+  },
+  {
+   "word": "rub",
+   "zh": "摩擦",
+   "emoji": "🧽",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"rub\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"24\" width=\"28\" height=\"18\" rx=\"6\" fill=\"#fde68a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 52h52\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 33H4M8 28l-5 5 5 5M52 33h8M56 28l5 5-5 5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "rʌb",
+   "parts": [
+    "r",
+    "u",
+    "b",
+    ""
+   ],
+   "audio": "short-u/rub.mp3"
+  },
+  {
+   "word": "tub",
+   "zh": "浴缸",
+   "emoji": "🛁",
+   "phon": "tʌb",
+   "parts": [
+    "t",
+    "u",
+    "b",
+    ""
+   ],
+   "audio": "short-u/tub.mp3"
+  }
+ ],
+ "learnWords": [
+  "sun",
+  "bus",
+  "cup"
+ ],
+ "start": {
+  "front": "s",
+  "back": "n"
+ },
+ "fronts": [
+  "b",
+  "c",
+  "f",
+  "h",
+  "m",
+  "n",
+  "r",
+  "s",
+  "t"
+ ],
+ "backs": [
+  "b",
+  "d",
+  "g",
+  "n",
+  "p",
+  "s",
+  "t"
+ ],
+ "letters": [
+  "b",
+  "c",
+  "d",
+  "f",
+  "g",
+  "h",
+  "m",
+  "n",
+  "p",
+  "r",
+  "s",
+  "t",
+  "u"
+ ]
+}

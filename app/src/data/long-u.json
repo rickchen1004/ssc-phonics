@@ -1,0 +1,325 @@
+{
+ "id": "long-u",
+ "title": "長母音 u [ju] [u]",
+ "kind": "long",
+ "coach": "長音 u 唸 <b>[ju]</b> 或 <b>[u]</b>，<br>像「ㄧㄨ」或「ㄨ」。",
+ "words": [
+  {
+   "word": "cute",
+   "zh": "可愛的",
+   "emoji": "🥰",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"cute\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"34\" r=\"22\" fill=\"#f6d5c8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"23\" cy=\"30\" r=\"4\" fill=\"currentColor\"/><circle cx=\"41\" cy=\"30\" r=\"4\" fill=\"currentColor\"/><path d=\"M25 42q7 7 14 0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 8c-6-6-12 3 0 10 12-7 6-16 0-10z\" fill=\"#e2685a\"/></svg>",
+   "phon": "kjut",
+   "parts": [
+    "c",
+    "u",
+    "t",
+    "e"
+   ],
+   "audio": "long-u/cute.mp3"
+  },
+  {
+   "word": "rule",
+   "zh": "規則",
+   "emoji": "📋",
+   "phon": "rul",
+   "parts": [
+    "r",
+    "u",
+    "l",
+    "e"
+   ],
+   "audio": "long-u/rule.mp3"
+  },
+  {
+   "word": "tube",
+   "zh": "管子",
+   "emoji": "🧴",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"tube\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 12h28l-6 36H24z\" fill=\"#abc3b8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M26 48h12v10H26zM18 12V6h28v6\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "tub",
+   "parts": [
+    "t",
+    "u",
+    "b",
+    "e"
+   ],
+   "audio": "long-u/tube.mp3"
+  },
+  {
+   "word": "flute",
+   "zh": "長笛",
+   "emoji": "🎶",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"flute\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 52L54 12l5 6-48 40z\" fill=\"#cbd5e1\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"42\" r=\"2\" fill=\"currentColor\"/><circle cx=\"33\" cy=\"34\" r=\"2\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"27\" r=\"2\" fill=\"currentColor\"/><path d=\"M14 16v16M14 16l10-4\" stroke=\"#c8913f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><circle cx=\"11\" cy=\"32\" r=\"4\" fill=\"#c8913f\"/></svg>",
+   "phon": "flut",
+   "parts": [
+    "fl",
+    "u",
+    "t",
+    "e"
+   ],
+   "audio": "long-u/flute.mp3"
+  },
+  {
+   "word": "new",
+   "zh": "新的",
+   "emoji": "🆕",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"new\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32 4l7 13 14-4-4 14 11 7-12 7 4 15-14-4-6 12-7-12-14 4 4-15-10-8 12-6-4-14 14 4z\" fill=\"#f2c14e\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 40V26l16 14V26\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "nu",
+   "parts": [
+    "n",
+    "ew",
+    "",
+    ""
+   ],
+   "audio": "long-u/new.mp3"
+  },
+  {
+   "word": "few",
+   "zh": "很少的",
+   "emoji": "🤏",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"few\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"44\" r=\"7\" fill=\"#c8913f\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"30\" cy=\"44\" r=\"7\" fill=\"#c8913f\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"3\" stroke-dasharray=\"4 4\"><circle cx=\"50\" cy=\"44\" r=\"7\"/><circle cx=\"14\" cy=\"22\" r=\"7\"/><circle cx=\"32\" cy=\"22\" r=\"7\"/><circle cx=\"50\" cy=\"22\" r=\"7\"/></g></svg>",
+   "phon": "fju",
+   "parts": [
+    "f",
+    "ew",
+    "",
+    ""
+   ],
+   "audio": "long-u/few.mp3"
+  },
+  {
+   "word": "news",
+   "zh": "新聞",
+   "emoji": "📰",
+   "phon": "nuz",
+   "parts": [
+    "n",
+    "ew",
+    "s",
+    ""
+   ],
+   "audio": "long-u/news.mp3"
+  },
+  {
+   "word": "fruit",
+   "zh": "水果",
+   "emoji": "🍎",
+   "phon": "frut",
+   "parts": [
+    "fr",
+    "ui",
+    "t",
+    ""
+   ],
+   "audio": "long-u/fruit.mp3"
+  },
+  {
+   "word": "juice",
+   "zh": "果汁",
+   "emoji": "🧃",
+   "phon": "dʒus",
+   "parts": [
+    "j",
+    "ui",
+    "ce",
+    ""
+   ],
+   "audio": "long-u/juice.mp3"
+  },
+  {
+   "word": "suit",
+   "zh": "西裝",
+   "emoji": "🤵",
+   "phon": "sut",
+   "parts": [
+    "s",
+    "ui",
+    "t",
+    ""
+   ],
+   "audio": "long-u/suit.mp3"
+  },
+  {
+   "word": "blue",
+   "zh": "藍色的",
+   "emoji": "🔵",
+   "phon": "blu",
+   "parts": [
+    "bl",
+    "ue",
+    "",
+    ""
+   ],
+   "audio": "long-u/blue.mp3"
+  },
+  {
+   "word": "glue",
+   "zh": "膠水",
+   "emoji": "🧴",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"glue\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 24h24v34H20z\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M26 24l4-18h4l4 18z\" fill=\"#e2685a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 34h24v14H20z\" fill=\"#abc3b8\"/></svg>",
+   "phon": "ɡlu",
+   "parts": [
+    "gl",
+    "ue",
+    "",
+    ""
+   ],
+   "audio": "long-u/glue.mp3"
+  },
+  {
+   "word": "true",
+   "zh": "真的",
+   "emoji": "✅",
+   "phon": "tru",
+   "parts": [
+    "tr",
+    "ue",
+    "",
+    ""
+   ],
+   "audio": "long-u/true.mp3"
+  },
+  {
+   "word": "argue",
+   "zh": "爭論",
+   "emoji": "🗣",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"argue\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 10h28v20H18l-9 8v-8H4z\" fill=\"#e2b6a2\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32 30h28v20h-5v8l-9-8H32z\" fill=\"#abc3b8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18 15v7M18 26v.5M46 35v7M46 46v.5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "ˈɑrɡju",
+   "parts": [
+    "arg",
+    "ue",
+    "",
+    ""
+   ],
+   "audio": "long-u/argue.mp3"
+  },
+  {
+   "word": "value",
+   "zh": "價值",
+   "emoji": "💎",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"value\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 12h32l12 16-28 30L4 28z\" fill=\"#abc3b8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 28h56M22 28l10 30 10-30-10-16z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "ˈvælju",
+   "parts": [
+    "val",
+    "ue",
+    "",
+    ""
+   ],
+   "audio": "long-u/value.mp3"
+  },
+  {
+   "word": "barbecue",
+   "zh": "烤肉",
+   "emoji": "🍢",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"barbecue\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 30h48c0 12-10 20-24 20S8 42 8 30z\" fill=\"#8a8f80\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 49l-6 11M44 49l6 11M10 30h44\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"24\" r=\"5\" fill=\"#a4502f\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"24\" r=\"5\" fill=\"#a4502f\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 20c-4-5 4-8 0-13M54 22c-4-5 4-8 0-13\" stroke=\"#c8913f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+   "phon": "ˈbɑrbɪkju",
+   "parts": [
+    "barbec",
+    "ue",
+    "",
+    ""
+   ],
+   "audio": "long-u/barbecue.mp3"
+  },
+  {
+   "word": "cut",
+   "zh": "剪、切",
+   "emoji": "✂",
+   "phon": "kʌt",
+   "parts": [
+    "c",
+    "u",
+    "t",
+    ""
+   ],
+   "audio": "short-u/cut.mp3"
+  },
+  {
+   "word": "tub",
+   "zh": "浴缸",
+   "emoji": "🛁",
+   "phon": "tʌb",
+   "parts": [
+    "t",
+    "u",
+    "b",
+    ""
+   ],
+   "audio": "short-u/tub.mp3"
+  }
+ ],
+ "vowels": [
+  "e",
+  "i",
+  "u",
+  "w"
+ ],
+ "pats": [
+  [
+   "u_e",
+   "最後的 e 不發音",
+   "cute"
+  ],
+  [
+   "ew",
+   "常在字的最後",
+   "new"
+  ],
+  [
+   "ui",
+   "常在字的中間",
+   "fruit"
+  ],
+  [
+   "ue",
+   "常在字的最後，唸 [u] 或 [ju]",
+   "blue"
+  ]
+ ],
+ "pat": {
+  "cute": "u_e",
+  "rule": "u_e",
+  "tube": "u_e",
+  "flute": "u_e",
+  "new": "ew",
+  "few": "ew",
+  "news": "ew",
+  "fruit": "ui",
+  "juice": "ui",
+  "suit": "ui",
+  "blue": "ue",
+  "glue": "ue",
+  "true": "ue",
+  "argue": "ue",
+  "value": "ue",
+  "barbecue": "ue"
+ },
+ "shorts": [
+  "cut",
+  "tub"
+ ],
+ "pairs": {
+  "cut": "cute",
+  "tub": "tube"
+ },
+ "bySound": {
+  "ue": [
+   [
+    "u",
+    [
+     "blue",
+     "glue",
+     "true"
+    ]
+   ],
+   [
+    "ju",
+    [
+     "argue",
+     "value",
+     "barbecue"
+    ]
+   ]
+  ]
+ }
+}

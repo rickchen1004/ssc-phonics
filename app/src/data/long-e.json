@@ -1,0 +1,315 @@
+{
+ "id": "long-e",
+ "title": "長母音 e [i]",
+ "kind": "long",
+ "coach": "長音 e 唸 <b>[i]</b>，像注音「ㄧ」。<br>點卡片，聽兩種拼法！",
+ "words": [
+  {
+   "word": "bee",
+   "zh": "蜜蜂",
+   "emoji": "🐝",
+   "phon": "bi",
+   "parts": [
+    "b",
+    "ee",
+    "",
+    ""
+   ],
+   "audio": "long-e/bee.mp3"
+  },
+  {
+   "word": "tree",
+   "zh": "樹",
+   "emoji": "🌳",
+   "phon": "tri",
+   "parts": [
+    "tr",
+    "ee",
+    "",
+    ""
+   ],
+   "audio": "long-e/tree.mp3"
+  },
+  {
+   "word": "three",
+   "zh": "三",
+   "emoji": "3️⃣",
+   "phon": "θri",
+   "parts": [
+    "thr",
+    "ee",
+    "",
+    ""
+   ],
+   "audio": "long-e/three.mp3"
+  },
+  {
+   "word": "green",
+   "zh": "綠色的",
+   "emoji": "🟢",
+   "phon": "ɡrin",
+   "parts": [
+    "gr",
+    "ee",
+    "n",
+    ""
+   ],
+   "audio": "long-e/green.mp3"
+  },
+  {
+   "word": "sheep",
+   "zh": "綿羊",
+   "emoji": "🐑",
+   "phon": "ʃip",
+   "parts": [
+    "sh",
+    "ee",
+    "p",
+    ""
+   ],
+   "audio": "long-e/sheep.mp3"
+  },
+  {
+   "word": "queen",
+   "zh": "女王、皇后",
+   "emoji": "👸",
+   "phon": "kwin",
+   "parts": [
+    "qu",
+    "ee",
+    "n",
+    ""
+   ],
+   "audio": "long-e/queen.mp3"
+  },
+  {
+   "word": "knee",
+   "zh": "膝蓋",
+   "emoji": "🦵",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"knee\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22 6l10 28-6 24h12\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"32\" cy=\"34\" r=\"11\" stroke=\"#c8913f\" stroke-width=\"4\"/></svg>",
+   "phon": "ni",
+   "parts": [
+    "kn",
+    "ee",
+    "",
+    ""
+   ],
+   "audio": "long-e/knee.mp3"
+  },
+  {
+   "word": "week",
+   "zh": "星期",
+   "emoji": "📅",
+   "phon": "wik",
+   "parts": [
+    "w",
+    "ee",
+    "k",
+    ""
+   ],
+   "audio": "long-e/week.mp3"
+  },
+  {
+   "word": "sea",
+   "zh": "海",
+   "emoji": "🌊",
+   "phon": "si",
+   "parts": [
+    "s",
+    "ea",
+    "",
+    ""
+   ],
+   "audio": "long-e/sea.mp3"
+  },
+  {
+   "word": "tea",
+   "zh": "茶",
+   "emoji": "🍵",
+   "phon": "ti",
+   "parts": [
+    "t",
+    "ea",
+    "",
+    ""
+   ],
+   "audio": "long-e/tea.mp3"
+  },
+  {
+   "word": "meat",
+   "zh": "肉",
+   "emoji": "🍖",
+   "phon": "mit",
+   "parts": [
+    "m",
+    "ea",
+    "t",
+    ""
+   ],
+   "audio": "long-e/meat.mp3"
+  },
+  {
+   "word": "bean",
+   "zh": "豆子",
+   "emoji": "🫘",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"bean\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 22c10-14 34-10 36 8s-14 30-26 26-6-14-8-18-6-10-2-16z\" fill=\"#a4502f\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M26 28q10 0 10 14\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\"/></svg>",
+   "phon": "bin",
+   "parts": [
+    "b",
+    "ea",
+    "n",
+    ""
+   ],
+   "audio": "long-e/bean.mp3"
+  },
+  {
+   "word": "peach",
+   "zh": "桃子",
+   "emoji": "🍑",
+   "phon": "pitʃ",
+   "parts": [
+    "p",
+    "ea",
+    "ch",
+    ""
+   ],
+   "audio": "long-e/peach.mp3"
+  },
+  {
+   "word": "seat",
+   "zh": "座位",
+   "emoji": "💺",
+   "phon": "sit",
+   "parts": [
+    "s",
+    "ea",
+    "t",
+    ""
+   ],
+   "audio": "long-e/seat.mp3"
+  },
+  {
+   "word": "eat",
+   "zh": "吃",
+   "emoji": "🍽",
+   "phon": "it",
+   "parts": [
+    "",
+    "ea",
+    "t",
+    ""
+   ],
+   "audio": "long-e/eat.mp3"
+  },
+  {
+   "word": "wheel",
+   "zh": "輪子",
+   "emoji": "🛞",
+   "phon": "wil",
+   "parts": [
+    "wh",
+    "ee",
+    "l",
+    ""
+   ],
+   "audio": "long-e/wheel.mp3"
+  },
+  {
+   "word": "set",
+   "zh": "放置；一組",
+   "emoji": "📦",
+   "phon": "sɛt",
+   "parts": [
+    "s",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/set.mp3"
+  },
+  {
+   "word": "well",
+   "zh": "很好地",
+   "emoji": "👍",
+   "phon": "wɛl",
+   "parts": [
+    "w",
+    "e",
+    "ll",
+    ""
+   ],
+   "audio": "long-e/well.mp3"
+  },
+  {
+   "word": "red",
+   "zh": "紅色的",
+   "emoji": "🔴",
+   "phon": "rɛd",
+   "parts": [
+    "r",
+    "e",
+    "d",
+    ""
+   ],
+   "audio": "short-e/red.mp3"
+  },
+  {
+   "word": "read",
+   "zh": "閱讀",
+   "emoji": "📖",
+   "phon": "rid",
+   "parts": [
+    "r",
+    "ea",
+    "d",
+    ""
+   ],
+   "audio": "long-e/read.mp3"
+  }
+ ],
+ "vowels": [
+  "a",
+  "e"
+ ],
+ "pats": [
+  [
+   "ee",
+   "兩個 e 一起唸長音",
+   "tree"
+  ],
+  [
+   "ea",
+   "e 加 a，只唸 e 的長音",
+   "sea"
+  ]
+ ],
+ "pat": {
+  "bee": "ee",
+  "tree": "ee",
+  "three": "ee",
+  "green": "ee",
+  "sheep": "ee",
+  "queen": "ee",
+  "knee": "ee",
+  "week": "ee",
+  "sea": "ea",
+  "tea": "ea",
+  "meat": "ea",
+  "bean": "ea",
+  "peach": "ea",
+  "seat": "ea",
+  "eat": "ea",
+  "wheel": "ee"
+ },
+ "shorts": [
+  "set",
+  "well",
+  "red"
+ ],
+ "pairs": {
+  "set": "seat",
+  "well": "wheel",
+  "red": "read"
+ },
+ "bySound": {}
+}

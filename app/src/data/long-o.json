@@ -1,0 +1,294 @@
+{
+ "id": "long-o",
+ "title": "長母音 o [o]",
+ "kind": "long",
+ "coach": "長音 o 唸 <b>[o]</b>，像注音「ㄡ」。<br>點卡片，聽三種拼法！",
+ "words": [
+  {
+   "word": "nose",
+   "zh": "鼻子",
+   "emoji": "👃",
+   "phon": "noz",
+   "parts": [
+    "n",
+    "o",
+    "s",
+    "e"
+   ],
+   "audio": "long-o/nose.mp3"
+  },
+  {
+   "word": "rose",
+   "zh": "玫瑰",
+   "emoji": "🌹",
+   "phon": "roz",
+   "parts": [
+    "r",
+    "o",
+    "s",
+    "e"
+   ],
+   "audio": "long-o/rose.mp3"
+  },
+  {
+   "word": "home",
+   "zh": "家",
+   "emoji": "🏠",
+   "phon": "hom",
+   "parts": [
+    "h",
+    "o",
+    "m",
+    "e"
+   ],
+   "audio": "long-o/home.mp3"
+  },
+  {
+   "word": "rope",
+   "zh": "繩子",
+   "emoji": "🪢",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"rope\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 50c12 0 14-34 28-34s14 24 0 24-10-18 4-16 8 26 20 26\" stroke=\"#c8913f\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "phon": "rop",
+   "parts": [
+    "r",
+    "o",
+    "p",
+    "e"
+   ],
+   "audio": "long-o/rope.mp3"
+  },
+  {
+   "word": "note",
+   "zh": "筆記",
+   "emoji": "📝",
+   "phon": "not",
+   "parts": [
+    "n",
+    "o",
+    "t",
+    "e"
+   ],
+   "audio": "long-o/note.mp3"
+  },
+  {
+   "word": "hope",
+   "zh": "希望",
+   "emoji": "🙏",
+   "phon": "hop",
+   "parts": [
+    "h",
+    "o",
+    "p",
+    "e"
+   ],
+   "audio": "long-o/hope.mp3"
+  },
+  {
+   "word": "joke",
+   "zh": "笑話",
+   "emoji": "😆",
+   "phon": "dʒok",
+   "parts": [
+    "j",
+    "o",
+    "k",
+    "e"
+   ],
+   "audio": "long-o/joke.mp3"
+  },
+  {
+   "word": "boat",
+   "zh": "船",
+   "emoji": "⛵",
+   "phon": "bot",
+   "parts": [
+    "b",
+    "oa",
+    "t",
+    ""
+   ],
+   "audio": "long-o/boat.mp3"
+  },
+  {
+   "word": "coat",
+   "zh": "外套",
+   "emoji": "🧥",
+   "phon": "kot",
+   "parts": [
+    "c",
+    "oa",
+    "t",
+    ""
+   ],
+   "audio": "long-o/coat.mp3"
+  },
+  {
+   "word": "goat",
+   "zh": "山羊",
+   "emoji": "🐐",
+   "phon": "ɡot",
+   "parts": [
+    "g",
+    "oa",
+    "t",
+    ""
+   ],
+   "audio": "long-o/goat.mp3"
+  },
+  {
+   "word": "road",
+   "zh": "道路",
+   "emoji": "🛣",
+   "phon": "rod",
+   "parts": [
+    "r",
+    "oa",
+    "d",
+    ""
+   ],
+   "audio": "long-o/road.mp3"
+  },
+  {
+   "word": "toast",
+   "zh": "吐司",
+   "emoji": "🍞",
+   "phon": "tost",
+   "parts": [
+    "t",
+    "oa",
+    "st",
+    ""
+   ],
+   "audio": "long-o/toast.mp3"
+  },
+  {
+   "word": "snow",
+   "zh": "雪",
+   "emoji": "❄",
+   "phon": "sno",
+   "parts": [
+    "sn",
+    "ow",
+    "",
+    ""
+   ],
+   "audio": "long-o/snow.mp3"
+  },
+  {
+   "word": "bowl",
+   "zh": "碗",
+   "emoji": "🥣",
+   "phon": "bol",
+   "parts": [
+    "b",
+    "ow",
+    "l",
+    ""
+   ],
+   "audio": "long-o/bowl.mp3"
+  },
+  {
+   "word": "slow",
+   "zh": "慢的",
+   "emoji": "🐢",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"slow\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 42c0-22 36-22 36 0z\" fill=\"#86a86b\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"54\" cy=\"36\" r=\"7\" fill=\"#bccba6\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18 42v10M40 42v10\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "slo",
+   "parts": [
+    "sl",
+    "ow",
+    "",
+    ""
+   ],
+   "audio": "long-o/slow.mp3"
+  },
+  {
+   "word": "show",
+   "zh": "表演；給人看",
+   "emoji": "🎭",
+   "phon": "ʃo",
+   "parts": [
+    "sh",
+    "ow",
+    "",
+    ""
+   ],
+   "audio": "long-o/show.mp3"
+  },
+  {
+   "word": "not",
+   "zh": "不是",
+   "emoji": "🚫",
+   "phon": "nɑt",
+   "parts": [
+    "n",
+    "o",
+    "t",
+    ""
+   ],
+   "audio": "short-o/not.mp3"
+  },
+  {
+   "word": "hop",
+   "zh": "單腳跳",
+   "emoji": "🐇",
+   "phon": "hɑp",
+   "parts": [
+    "h",
+    "o",
+    "p",
+    ""
+   ],
+   "audio": "short-o/hop.mp3"
+  }
+ ],
+ "vowels": [
+  "a",
+  "e",
+  "o",
+  "w"
+ ],
+ "pats": [
+  [
+   "o_e",
+   "最後的 e 不發音",
+   "nose"
+  ],
+  [
+   "oa",
+   "常在字的中間",
+   "boat"
+  ],
+  [
+   "ow",
+   "常在字的最後",
+   "snow"
+  ]
+ ],
+ "pat": {
+  "nose": "o_e",
+  "rose": "o_e",
+  "home": "o_e",
+  "rope": "o_e",
+  "note": "o_e",
+  "hope": "o_e",
+  "joke": "o_e",
+  "boat": "oa",
+  "coat": "oa",
+  "goat": "oa",
+  "road": "oa",
+  "toast": "oa",
+  "snow": "ow",
+  "bowl": "ow",
+  "slow": "ow",
+  "show": "ow"
+ },
+ "shorts": [
+  "not",
+  "hop"
+ ],
+ "pairs": {
+  "not": "note",
+  "hop": "hope"
+ },
+ "bySound": {}
+}

@@ -1,0 +1,241 @@
+{
+ "id": "short-e",
+ "title": "短母音 e [ɛ]",
+ "kind": "short",
+ "vowel": "e",
+ "coach": "嘴巴張開一半，嘴角輕輕往兩邊拉。<br>點卡片，聽中間的 <b>e</b>！",
+ "words": [
+  {
+   "word": "bed",
+   "zh": "床",
+   "emoji": "🛏",
+   "phon": "bɛd",
+   "parts": [
+    "b",
+    "e",
+    "d",
+    ""
+   ],
+   "audio": "short-e/bed.mp3"
+  },
+  {
+   "word": "get",
+   "zh": "得到、拿到",
+   "emoji": "🤲",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"get\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"6\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#f9a8d4\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32 6v18M20 14h24\" stroke=\"#be185d\" stroke-width=\"3\"/><path d=\"M32 29v7M28 33l4 4 4-4\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 43c0 8 10 13 24 13s24-5 24-13z\" fill=\"#fde68a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 46v4M28 47v4M36 47v4M44 46v4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+   "phon": "gɛt",
+   "parts": [
+    "g",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/get.mp3"
+  },
+  {
+   "word": "hen",
+   "zh": "母雞",
+   "emoji": "🐔",
+   "phon": "hɛn",
+   "parts": [
+    "h",
+    "e",
+    "n",
+    ""
+   ],
+   "audio": "short-e/hen.mp3"
+  },
+  {
+   "word": "leg",
+   "zh": "腿",
+   "emoji": "🦵",
+   "phon": "lɛg",
+   "parts": [
+    "l",
+    "e",
+    "g",
+    ""
+   ],
+   "audio": "short-e/leg.mp3"
+  },
+  {
+   "word": "let",
+   "zh": "讓",
+   "emoji": "🙆",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"let\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"8\" width=\"28\" height=\"48\" rx=\"2\" fill=\"#334155\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 8L7 13v38l9 5z\" fill=\"#fdba74\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"11\" cy=\"33\" r=\"1.8\" fill=\"currentColor\"/><path d=\"M60 32H34M42 24l-8 8 8 8\" stroke=\"#22c55e\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "lɛt",
+   "parts": [
+    "l",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/let.mp3"
+  },
+  {
+   "word": "net",
+   "zh": "網子",
+   "emoji": "🥅",
+   "phon": "nɛt",
+   "parts": [
+    "n",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/net.mp3"
+  },
+  {
+   "word": "pen",
+   "zh": "筆",
+   "emoji": "🖊",
+   "phon": "pɛn",
+   "parts": [
+    "p",
+    "e",
+    "n",
+    ""
+   ],
+   "audio": "short-e/pen.mp3"
+  },
+  {
+   "word": "pet",
+   "zh": "寵物",
+   "emoji": "🐶",
+   "phon": "pɛt",
+   "parts": [
+    "p",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/pet.mp3"
+  },
+  {
+   "word": "red",
+   "zh": "紅色的",
+   "emoji": "🔴",
+   "phon": "rɛd",
+   "parts": [
+    "r",
+    "e",
+    "d",
+    ""
+   ],
+   "audio": "short-e/red.mp3"
+  },
+  {
+   "word": "set",
+   "zh": "一組；放置",
+   "emoji": "🧩",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"set\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 14h13l-2 24h-9z\" fill=\"#86efac\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M25.5 14h13l-2 24h-9z\" fill=\"#86efac\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 14h13l-2 24h-9z\" fill=\"#86efac\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 46v5h46v-5M32 51v5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "sɛt",
+   "parts": [
+    "s",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/set.mp3"
+  },
+  {
+   "word": "ten",
+   "zh": "十",
+   "emoji": "🔟",
+   "phon": "tɛn",
+   "parts": [
+    "t",
+    "e",
+    "n",
+    ""
+   ],
+   "audio": "short-e/ten.mp3"
+  },
+  {
+   "word": "wet",
+   "zh": "濕的",
+   "emoji": "💧",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"wet\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22 12l-12 8 5 9 6-4v27h22V25l6 4 5-9-12-8c-2 4-6 6-10 6s-8-2-10-6z\" fill=\"#7dd3fc\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 34c-2.5 3.5-4 6-4 7.5a4 4 0 0 0 8 0c0-1.5-1.5-4-4-7.5z\" fill=\"#2563eb\"/><path d=\"M37 42c-2.5 3.5-4 6-4 7.5a4 4 0 0 0 8 0c0-1.5-1.5-4-4-7.5z\" fill=\"#2563eb\"/><path d=\"M10 40c-2.5 3.5-4 6-4 7.5a4 4 0 0 0 8 0c0-1.5-1.5-4-4-7.5z\" fill=\"#60a5fa\"/><path d=\"M54 46c-2.5 3.5-4 6-4 7.5a4 4 0 0 0 8 0c0-1.5-1.5-4-4-7.5z\" fill=\"#60a5fa\"/></svg>",
+   "phon": "wɛt",
+   "parts": [
+    "w",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/wet.mp3"
+  },
+  {
+   "word": "yes",
+   "zh": "是、對",
+   "emoji": "🙋",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"yes\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 10h44a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H28l-10 10V42h-8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z\" fill=\"#bbf7d0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 26l8 8 16-16\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "jɛs",
+   "parts": [
+    "y",
+    "e",
+    "s",
+    ""
+   ],
+   "audio": "short-e/yes.mp3"
+  },
+  {
+   "word": "yet",
+   "zh": "還（沒）",
+   "emoji": "⏳",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"yet\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17 7h30M17 57h30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M21 7c0 12 9 16 9 25s-9 13-9 25h22c0-12-9-16-9-25s9-13 9-25z\" fill=\"#e0f2fe\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 13h16c-1 6-6 10-8 12-2-2-7-6-8-12z\" fill=\"#fbbf24\"/><path d=\"M32 32v14\" stroke=\"#fbbf24\" stroke-width=\"2\"/><path d=\"M26 55c1-5 3-7 6-7s5 2 6 7z\" fill=\"#fbbf24\"/></svg>",
+   "phon": "jɛt",
+   "parts": [
+    "y",
+    "e",
+    "t",
+    ""
+   ],
+   "audio": "short-e/yet.mp3"
+  }
+ ],
+ "learnWords": [
+  "bed",
+  "hen",
+  "ten"
+ ],
+ "start": {
+  "front": "p",
+  "back": "n"
+ },
+ "fronts": [
+  "b",
+  "g",
+  "h",
+  "l",
+  "n",
+  "p",
+  "r",
+  "s",
+  "t",
+  "w",
+  "y"
+ ],
+ "backs": [
+  "d",
+  "g",
+  "n",
+  "s",
+  "t"
+ ],
+ "letters": [
+  "b",
+  "d",
+  "e",
+  "g",
+  "h",
+  "l",
+  "n",
+  "p",
+  "r",
+  "s",
+  "t",
+  "w",
+  "y"
+ ]
+}

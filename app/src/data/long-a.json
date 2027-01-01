@@ -1,0 +1,355 @@
+{
+ "id": "long-a",
+ "title": "長母音 a [e]",
+ "kind": "long",
+ "coach": "長音 a 唸 <b>[e]</b>，像注音「ㄟ」。<br>點卡片，聽三種拼法！",
+ "words": [
+  {
+   "word": "cake",
+   "zh": "蛋糕",
+   "emoji": "🍰",
+   "phon": "kek",
+   "parts": [
+    "c",
+    "a",
+    "k",
+    "e"
+   ],
+   "audio": "long-a/cake.mp3"
+  },
+  {
+   "word": "gate",
+   "zh": "大門",
+   "emoji": "🚪",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"gate\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 56V14M56 56V14\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 24h17v30H13zM34 24h17v30H34z\" fill=\"#e5a857\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21 24v30M43 24v30M13 38h17M34 38h17\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "get",
+   "parts": [
+    "g",
+    "a",
+    "t",
+    "e"
+   ],
+   "audio": "long-a/gate.mp3"
+  },
+  {
+   "word": "lake",
+   "zh": "湖",
+   "emoji": "🏞",
+   "phon": "lek",
+   "parts": [
+    "l",
+    "a",
+    "k",
+    "e"
+   ],
+   "audio": "long-a/lake.mp3"
+  },
+  {
+   "word": "wave",
+   "zh": "波浪；揮手",
+   "emoji": "🌊",
+   "phon": "wev",
+   "parts": [
+    "w",
+    "a",
+    "v",
+    "e"
+   ],
+   "audio": "long-a/wave.mp3"
+  },
+  {
+   "word": "tape",
+   "zh": "膠帶",
+   "emoji": "📼",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"tape\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"28\" cy=\"32\" r=\"21\" fill=\"#e5bd8e\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"28\" cy=\"32\" r=\"9\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 53h30l-4-5 4-5H44\" fill=\"#e5bd8e\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "tep",
+   "parts": [
+    "t",
+    "a",
+    "p",
+    "e"
+   ],
+   "audio": "long-a/tape.mp3"
+  },
+  {
+   "word": "hate",
+   "zh": "討厭",
+   "emoji": "😡",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"hate\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"28\" cy=\"34\" r=\"22\" fill=\"#e2b6a2\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M17 25l8 5M39 25l-8 5M19 46q9-8 18 0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M46 6l12 12M58 6L46 18\" stroke=\"#b91c1c\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+   "phon": "het",
+   "parts": [
+    "h",
+    "a",
+    "t",
+    "e"
+   ],
+   "audio": "long-a/hate.mp3"
+  },
+  {
+   "word": "rain",
+   "zh": "雨",
+   "emoji": "🌧",
+   "phon": "ren",
+   "parts": [
+    "r",
+    "ai",
+    "n",
+    ""
+   ],
+   "audio": "long-a/rain.mp3"
+  },
+  {
+   "word": "nail",
+   "zh": "指甲；釘子",
+   "emoji": "💅",
+   "phon": "nel",
+   "parts": [
+    "n",
+    "ai",
+    "l",
+    ""
+   ],
+   "audio": "long-a/nail.mp3"
+  },
+  {
+   "word": "tail",
+   "zh": "尾巴",
+   "emoji": "🐒",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"tail\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"22\" cy=\"44\" rx=\"17\" ry=\"12\" fill=\"#cbd5e1\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"30\" r=\"9\" fill=\"#cbd5e1\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 42c18 2 20-12 14-18s-2-14 6-12\" stroke=\"#c8913f\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "phon": "tel",
+   "parts": [
+    "t",
+    "ai",
+    "l",
+    ""
+   ],
+   "audio": "long-a/tail.mp3"
+  },
+  {
+   "word": "mail",
+   "zh": "郵件",
+   "emoji": "✉",
+   "phon": "mel",
+   "parts": [
+    "m",
+    "ai",
+    "l",
+    ""
+   ],
+   "audio": "long-a/mail.mp3"
+  },
+  {
+   "word": "main",
+   "zh": "主要的",
+   "emoji": "⭐",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"main\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"10\" cy=\"40\" r=\"7\" fill=\"#cbd5e1\"/><circle cx=\"54\" cy=\"40\" r=\"7\" fill=\"#cbd5e1\"/><path d=\"M32 8l7 15 16 2-12 11 3 17-14-8-14 8 3-17L9 25l16-2z\" fill=\"#f2c14e\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "men",
+   "parts": [
+    "m",
+    "ai",
+    "n",
+    ""
+   ],
+   "audio": "long-a/main.mp3"
+  },
+  {
+   "word": "day",
+   "zh": "白天；一天",
+   "emoji": "🌞",
+   "phon": "de",
+   "parts": [
+    "d",
+    "ay",
+    "",
+    ""
+   ],
+   "audio": "long-a/day.mp3"
+  },
+  {
+   "word": "say",
+   "zh": "說",
+   "emoji": "💬",
+   "phon": "se",
+   "parts": [
+    "s",
+    "ay",
+    "",
+    ""
+   ],
+   "audio": "long-a/say.mp3"
+  },
+  {
+   "word": "pay",
+   "zh": "付錢",
+   "emoji": "💵",
+   "phon": "pe",
+   "parts": [
+    "p",
+    "ay",
+    "",
+    ""
+   ],
+   "audio": "long-a/pay.mp3"
+  },
+  {
+   "word": "may",
+   "zh": "可以；也許",
+   "emoji": "❓",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"may\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 36l9 10 16-22\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><path d=\"M40 24c0-12 18-12 18 0 0 8-9 7-9 16\" stroke=\"#c8913f\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"49\" cy=\"52\" r=\"3.5\" fill=\"#c8913f\"/></svg>",
+   "phon": "me",
+   "parts": [
+    "m",
+    "ay",
+    "",
+    ""
+   ],
+   "audio": "long-a/may.mp3"
+  },
+  {
+   "word": "hat",
+   "zh": "帽子",
+   "emoji": "🎩",
+   "phon": "hæt",
+   "parts": [
+    "h",
+    "a",
+    "t",
+    ""
+   ],
+   "audio": "short-a/hat.mp3"
+  },
+  {
+   "word": "man",
+   "zh": "男人",
+   "emoji": "👨",
+   "phon": "mæn",
+   "parts": [
+    "m",
+    "a",
+    "n",
+    ""
+   ],
+   "audio": "short-a/man.mp3"
+  },
+  {
+   "word": "lack",
+   "zh": "缺少",
+   "emoji": "🈳",
+   "phon": "læk",
+   "parts": [
+    "l",
+    "a",
+    "ck",
+    ""
+   ],
+   "audio": "long-a/lack.mp3"
+  },
+  {
+   "word": "back",
+   "zh": "回來；背部",
+   "emoji": "🔙",
+   "phon": "bæk",
+   "parts": [
+    "b",
+    "a",
+    "ck",
+    ""
+   ],
+   "audio": "long-a/back.mp3"
+  },
+  {
+   "word": "pan",
+   "zh": "平底鍋",
+   "emoji": "🍳",
+   "phon": "pæn",
+   "parts": [
+    "p",
+    "a",
+    "n",
+    ""
+   ],
+   "audio": "long-a/pan.mp3"
+  },
+  {
+   "word": "bake",
+   "zh": "烘烤",
+   "emoji": "🍞",
+   "phon": "bek",
+   "parts": [
+    "b",
+    "a",
+    "k",
+    "e"
+   ],
+   "audio": "long-a/bake.mp3"
+  },
+  {
+   "word": "pain",
+   "zh": "疼痛",
+   "emoji": "🤕",
+   "phon": "pen",
+   "parts": [
+    "p",
+    "ai",
+    "n",
+    ""
+   ],
+   "audio": "long-a/pain.mp3"
+  }
+ ],
+ "vowels": [
+  "a",
+  "e",
+  "i",
+  "y"
+ ],
+ "pats": [
+  [
+   "a_e",
+   "最後的 e 不發音",
+   "cake"
+  ],
+  [
+   "ai",
+   "常在字的中間",
+   "rain"
+  ],
+  [
+   "ay",
+   "常在字的最後",
+   "day"
+  ]
+ ],
+ "pat": {
+  "cake": "a_e",
+  "gate": "a_e",
+  "lake": "a_e",
+  "wave": "a_e",
+  "tape": "a_e",
+  "hate": "a_e",
+  "rain": "ai",
+  "nail": "ai",
+  "tail": "ai",
+  "mail": "ai",
+  "main": "ai",
+  "day": "ay",
+  "say": "ay",
+  "pay": "ay",
+  "may": "ay"
+ },
+ "shorts": [
+  "hat",
+  "man",
+  "lack",
+  "back",
+  "pan"
+ ],
+ "pairs": {
+  "hat": "hate",
+  "man": "main",
+  "lack": "lake",
+  "back": "bake",
+  "pan": "pain"
+ },
+ "bySound": {}
+}

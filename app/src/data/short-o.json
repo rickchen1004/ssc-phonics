@@ -1,0 +1,238 @@
+{
+ "id": "short-o",
+ "title": "短母音 o [ɑ]",
+ "kind": "short",
+ "vowel": "o",
+ "coach": "嘴巴張得大大的，像看醫生時說「啊」。<br>點卡片，聽中間的 <b>o</b>！",
+ "words": [
+  {
+   "word": "box",
+   "zh": "箱子",
+   "emoji": "📦",
+   "phon": "bɑks",
+   "parts": [
+    "b",
+    "o",
+    "x",
+    ""
+   ],
+   "audio": "short-o/box.mp3"
+  },
+  {
+   "word": "dot",
+   "zh": "點",
+   "emoji": "⚫",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"dot\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"9\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"32\" r=\"21\" stroke=\"#c8913f\" stroke-width=\"4\" stroke-dasharray=\"6 6\"/></svg>",
+   "phon": "dɑt",
+   "parts": [
+    "d",
+    "o",
+    "t",
+    ""
+   ],
+   "audio": "short-o/dot.mp3"
+  },
+  {
+   "word": "fox",
+   "zh": "狐狸",
+   "emoji": "🦊",
+   "phon": "fɑks",
+   "parts": [
+    "f",
+    "o",
+    "x",
+    ""
+   ],
+   "audio": "short-o/fox.mp3"
+  },
+  {
+   "word": "hot",
+   "zh": "熱的",
+   "emoji": "🔥",
+   "phon": "hɑt",
+   "parts": [
+    "h",
+    "o",
+    "t",
+    ""
+   ],
+   "audio": "short-o/hot.mp3"
+  },
+  {
+   "word": "job",
+   "zh": "工作",
+   "emoji": "💼",
+   "phon": "dʒɑb",
+   "parts": [
+    "j",
+    "o",
+    "b",
+    ""
+   ],
+   "audio": "short-o/job.mp3"
+  },
+  {
+   "word": "jog",
+   "zh": "慢跑",
+   "emoji": "👟",
+   "phon": "dʒɑg",
+   "parts": [
+    "j",
+    "o",
+    "g",
+    ""
+   ],
+   "audio": "short-o/jog.mp3"
+  },
+  {
+   "word": "mop",
+   "zh": "拖把",
+   "emoji": "🧹",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"mop\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M46 6L28 40\" stroke=\"#b45309\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 36l18 9-2 5-18-9z\" fill=\"#94a3b8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18 42L8 56M23 45l-7 13M29 48l-3 12M35 50v10\" stroke=\"#60a5fa\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "phon": "mɑp",
+   "parts": [
+    "m",
+    "o",
+    "p",
+    ""
+   ],
+   "audio": "short-o/mop.mp3"
+  },
+  {
+   "word": "not",
+   "zh": "不是",
+   "emoji": "🚫",
+   "phon": "nɑt",
+   "parts": [
+    "n",
+    "o",
+    "t",
+    ""
+   ],
+   "audio": "short-o/not.mp3"
+  },
+  {
+   "word": "pop",
+   "zh": "爆開",
+   "emoji": "🎈",
+   "phon": "pɑp",
+   "parts": [
+    "p",
+    "o",
+    "p",
+    ""
+   ],
+   "audio": "short-o/pop.mp3"
+  },
+  {
+   "word": "pot",
+   "zh": "鍋子",
+   "emoji": "🍲",
+   "phon": "pɑt",
+   "parts": [
+    "p",
+    "o",
+    "t",
+    ""
+   ],
+   "audio": "short-o/pot.mp3"
+  },
+  {
+   "word": "top",
+   "zh": "頂端",
+   "emoji": "🔝",
+   "phon": "tɑp",
+   "parts": [
+    "t",
+    "o",
+    "p",
+    ""
+   ],
+   "audio": "short-o/top.mp3"
+  },
+  {
+   "word": "hop",
+   "zh": "單腳跳",
+   "emoji": "🐇",
+   "phon": "hɑp",
+   "parts": [
+    "h",
+    "o",
+    "p",
+    ""
+   ],
+   "audio": "short-o/hop.mp3"
+  },
+  {
+   "word": "nod",
+   "zh": "點頭",
+   "emoji": "🙂",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"nod\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"28\" cy=\"32\" r=\"18\" fill=\"#fde68a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 30h4M32 30h4M22 40q6 4 12 0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 14v34M48 21l6-7 6 7M48 41l6 7 6-7\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "nɑd",
+   "parts": [
+    "n",
+    "o",
+    "d",
+    ""
+   ],
+   "audio": "short-o/nod.mp3"
+  },
+  {
+   "word": "rob",
+   "zh": "搶劫",
+   "emoji": "🦹",
+   "phon": "rɑb",
+   "parts": [
+    "r",
+    "o",
+    "b",
+    ""
+   ],
+   "audio": "short-o/rob.mp3"
+  }
+ ],
+ "learnWords": [
+  "box",
+  "hot",
+  "top"
+ ],
+ "start": {
+  "front": "p",
+  "back": "t"
+ },
+ "fronts": [
+  "b",
+  "d",
+  "f",
+  "h",
+  "j",
+  "m",
+  "n",
+  "p",
+  "r",
+  "t"
+ ],
+ "backs": [
+  "b",
+  "d",
+  "g",
+  "p",
+  "t",
+  "x"
+ ],
+ "letters": [
+  "b",
+  "d",
+  "f",
+  "g",
+  "h",
+  "j",
+  "m",
+  "n",
+  "o",
+  "p",
+  "r",
+  "t",
+  "x"
+ ]
+}

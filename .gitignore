@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+node_modules/
+dist/
+.worktrees/
+*.local
+zz-*
+reference/
+.kiro/
+phonics-project.md

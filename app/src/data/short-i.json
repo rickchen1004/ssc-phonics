@@ -1,0 +1,245 @@
+{
+ "id": "short-i",
+ "title": "短母音 i [ɪ]",
+ "kind": "short",
+ "vowel": "i",
+ "coach": "嘴巴只張開一點點，短短地唸。<br>點卡片，聽中間的 <b>i</b>！",
+ "words": [
+  {
+   "word": "big",
+   "zh": "大的",
+   "emoji": "🐘",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"big\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 56h56\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"15\" cy=\"47\" r=\"7\" fill=\"#cbd5e1\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"41\" cy=\"36\" r=\"18\" fill=\"#fdba74\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32 27a9 9 0 0 1 8-5\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "phon": "bɪg",
+   "parts": [
+    "b",
+    "i",
+    "g",
+    ""
+   ],
+   "audio": "short-i/big.mp3"
+  },
+  {
+   "word": "dig",
+   "zh": "挖",
+   "emoji": "⛏",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"dig\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 57c8-14 20-17 28-17s20 3 28 17z\" fill=\"#d6a77a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M45 8L33 36\" stroke=\"#b45309\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M40 6h10\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M28 33l11 5-4 11c-4 2-10 0-11-4z\" fill=\"#94a3b8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "dɪg",
+   "parts": [
+    "d",
+    "i",
+    "g",
+    ""
+   ],
+   "audio": "short-i/dig.mp3"
+  },
+  {
+   "word": "fix",
+   "zh": "修理",
+   "emoji": "🔧",
+   "phon": "fɪks",
+   "parts": [
+    "f",
+    "i",
+    "x",
+    ""
+   ],
+   "audio": "short-i/fix.mp3"
+  },
+  {
+   "word": "hit",
+   "zh": "打",
+   "emoji": "🥊",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"hit\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 56l7-7\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M15 49l19-19\" stroke=\"#d97706\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"45\" cy=\"19\" r=\"8\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 13c2 3 2 9 0 12M49 13c-2 3-2 9 0 12\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M36 10l-3-4M56 26l5 2M54 9l4-4M38 30l-2 4\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "phon": "hɪt",
+   "parts": [
+    "h",
+    "i",
+    "t",
+    ""
+   ],
+   "audio": "short-i/hit.mp3"
+  },
+  {
+   "word": "kid",
+   "zh": "小孩",
+   "emoji": "🧒",
+   "phon": "kɪd",
+   "parts": [
+    "k",
+    "i",
+    "d",
+    ""
+   ],
+   "audio": "short-i/kid.mp3"
+  },
+  {
+   "word": "lid",
+   "zh": "蓋子",
+   "emoji": "🍯",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"lid\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 34h40v14a8 8 0 0 1-8 8H20a8 8 0 0 1-8-8z\" fill=\"#cbd5e1\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 39H7M52 39h5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 24a22 8 0 0 1 44 0z\" fill=\"#fdba74\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"32\" cy=\"13\" r=\"3.5\" fill=\"#fdba74\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 16l-2-4M58 16l2-4\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "lɪd",
+   "parts": [
+    "l",
+    "i",
+    "d",
+    ""
+   ],
+   "audio": "short-i/lid.mp3"
+  },
+  {
+   "word": "lip",
+   "zh": "嘴唇",
+   "emoji": "👄",
+   "phon": "lɪp",
+   "parts": [
+    "l",
+    "i",
+    "p",
+    ""
+   ],
+   "audio": "short-i/lip.mp3"
+  },
+  {
+   "word": "mix",
+   "zh": "混合",
+   "emoji": "🥣",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"mix\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 30h48a24 22 0 0 1-48 0z\" fill=\"#c4b5fd\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"32\" cy=\"30\" rx=\"24\" ry=\"5\" fill=\"#fde68a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M22 30c4-3 12-3 16 0s-6 3-8 0\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M38 29L52 5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M10 16a18 18 0 0 1 12-8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18 6l4 2-2 4\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "mɪks",
+   "parts": [
+    "m",
+    "i",
+    "x",
+    ""
+   ],
+   "audio": "short-i/mix.mp3"
+  },
+  {
+   "word": "pig",
+   "zh": "豬",
+   "emoji": "🐷",
+   "phon": "pɪg",
+   "parts": [
+    "p",
+    "i",
+    "g",
+    ""
+   ],
+   "audio": "short-i/pig.mp3"
+  },
+  {
+   "word": "pin",
+   "zh": "別針、圖釘",
+   "emoji": "📌",
+   "phon": "pɪn",
+   "parts": [
+    "p",
+    "i",
+    "n",
+    ""
+   ],
+   "audio": "short-i/pin.mp3"
+  },
+  {
+   "word": "sit",
+   "zh": "坐",
+   "emoji": "🪑",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"sit\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 37h24M12 37V14M14 37v19M34 37v19\" stroke=\"#b45309\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M27 21l-5 13h18l2 20M27 26l10 6\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"29\" cy=\"13\" r=\"6\" fill=\"#fde68a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "phon": "sɪt",
+   "parts": [
+    "s",
+    "i",
+    "t",
+    ""
+   ],
+   "audio": "short-i/sit.mp3"
+  },
+  {
+   "word": "six",
+   "zh": "六",
+   "emoji": "6️⃣",
+   "phon": "sɪks",
+   "parts": [
+    "s",
+    "i",
+    "x",
+    ""
+   ],
+   "audio": "short-i/six.mp3"
+  },
+  {
+   "word": "tip",
+   "zh": "尖端；小提示",
+   "emoji": "✏",
+   "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" role=\"img\" aria-label=\"tip\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"rotate(-35 32 32)\"><rect x=\"6\" y=\"26\" width=\"34\" height=\"12\" rx=\"2\" fill=\"#fde68a\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 26l14 6-14 6z\" fill=\"#fed7aa\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M49.5 30l4.5 2-4.5 2z\" fill=\"currentColor\"/></g><circle cx=\"50\" cy=\"19.5\" r=\"9\" stroke=\"#ec4899\" stroke-width=\"3\" stroke-dasharray=\"4 3\"/></svg>",
+   "phon": "tɪp",
+   "parts": [
+    "t",
+    "i",
+    "p",
+    ""
+   ],
+   "audio": "short-i/tip.mp3"
+  },
+  {
+   "word": "win",
+   "zh": "贏",
+   "emoji": "🏆",
+   "phon": "wɪn",
+   "parts": [
+    "w",
+    "i",
+    "n",
+    ""
+   ],
+   "audio": "short-i/win.mp3"
+  }
+ ],
+ "learnWords": [
+  "pig",
+  "kid",
+  "six"
+ ],
+ "start": {
+  "front": "p",
+  "back": "g"
+ },
+ "fronts": [
+  "b",
+  "d",
+  "f",
+  "h",
+  "k",
+  "l",
+  "m",
+  "p",
+  "s",
+  "t",
+  "w"
+ ],
+ "backs": [
+  "d",
+  "g",
+  "n",
+  "p",
+  "t",
+  "x"
+ ],
+ "letters": [
+  "b",
+  "d",
+  "f",
+  "g",
+  "h",
+  "i",
+  "k",
+  "l",
+  "m",
+  "n",
+  "p",
+  "s",
+  "t",
+  "w",
+  "x"
+ ]
+}
