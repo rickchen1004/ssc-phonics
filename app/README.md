@@ -9,6 +9,10 @@
 - `node scripts/site.mjs`、`node scripts/long-mix.mjs`：預覽開著時的自動檢查
 - `node scripts/quiz.mjs`：檢查出題（組成、不重複、機率平均）
 
+## 離線使用
+
+打包時 `offline-plugin.ts` 用 `sw-template.js` 產生 `dist/sw.js`，把整個網站（含音檔）存到手機。只在 https 或 localhost 生效。內容有改時版本號會變，手機下次連網開啟後重新下載。
+
 ## 改內容
 
 正本在這個資料夾：單字在 `src/data/<課>.json`，音檔在 `public/audio/`。舊版 HTML 已刪除，需要時看 git 標籤 `legacy-final`。
