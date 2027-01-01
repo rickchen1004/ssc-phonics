@@ -64,3 +64,43 @@ html body .lesson-root #view .submit:disabled{opacity:.4}
 }
 .lesson-root .typed.long{font-size:1.7rem;letter-spacing:.02em}
 @container lesson (max-height:450px){.lesson-root .typed.long{font-size:1.4rem}}
+
+/* 挑戰頁：一般／進階切換 */
+.lesson-root .modes{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:3px;border:2px solid var(--line);border-radius:16px;background:var(--card)}
+html body .lesson-root #view .modes button{min-height:44px;padding:0 .3rem;font-size:1rem;border:0;border-radius:12px;box-shadow:none;background:transparent}
+html body .lesson-root #view .modes button[aria-pressed=true]{background:var(--c0);color:#2f342a}
+.lesson-root .modes .ic{width:20px;height:20px;color:#9a6b1f;fill:currentColor}
+/* 挑戰頁的字母鍵：上下左右留 8px 以上（不算陰影） */
+html body .lesson-root #view.challenge .keys{gap:12px 8px}
+html body .lesson-root #view.challenge .keys button{box-shadow:0 3px 0 var(--cc,var(--line))}
+/* 成績畫面已經有按鈕，不再放切換鈕 */
+.lesson-root #view.challenge:has(.done) .modes{display:none}
+.lesson-root .modes{flex:none}
+@container lesson (max-height:620px){
+  .lesson-root #view.challenge{gap:5px;padding-top:5px}
+  html body .lesson-root #view.challenge .keys{gap:11px 8px}
+  html body .lesson-root #view .modes button{min-height:40px}
+  .lesson-root #view.challenge .stars svg{width:24px;height:24px}
+  .lesson-root #view.challenge .card.free{min-height:4.6rem;padding-top:.15rem;padding-bottom:.15rem}
+  .lesson-root #view.challenge #msg{min-height:1.2em;line-height:1.2}
+  .qwerty{gap:7px}
+  .lesson-root .done svg.mascot{width:96px;height:96px}
+}
+@container lesson (max-height:450px){
+  html body .lesson-root #view .modes button{min-height:34px;font-size:.9rem}
+  .lesson-root .modes{padding:1px}
+  .lesson-root #view.challenge{gap:3px;padding-top:3px}
+  .lesson-root #view.challenge .stars svg{width:18px;height:18px}
+  .lesson-root #view.challenge .label{font-size:.8rem;line-height:1.1;margin:0}
+  html body .lesson-root #view.challenge .keys{gap:9px 8px}
+  html body .lesson-root #view.challenge .keys button{min-height:36px}
+  .lesson-root #view.challenge #msg:empty{display:none}
+  .lesson-root #view.challenge #msg{font-size:.85rem}
+  .lesson-root #view.challenge .card.free{min-height:3.4rem}
+  .lesson-root .typed{font-size:1.7rem}
+  .qwerty{gap:4px}
+  html body .lesson-root #view .qrow button{min-height:35px}
+  html body .lesson-root #view .submit{min-height:36px}
+  .lesson-root .done svg.mascot{width:68px;height:68px}
+  .lesson-root .done h2{font-size:1.2rem}
+}

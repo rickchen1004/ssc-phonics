@@ -101,10 +101,28 @@ for (const [w0, h0] of [[375, 667], [320, 568], [390, 844]]) {
   await b.size(w0, h0); await click('回到一般挑戰');
   if (await b.ev(`!!document.querySelector('.qwerty')`)) problems.push('回不到一般挑戰');
 }
+/* 不用先做完一般挑戰，切換鈕可以直接進進階 */
+for (const [w0, h0] of [[375, 667], [320, 568], [390, 844]]) {
+  await b.size(w0, h0); await b.ev('localStorage.clear()');
+  for (const id of ids) {
+    await b.go(`${APP}#lesson/${id}`, 300);
+    await b.ev(`document.querySelectorAll('#tabs button')[2].click()`); await sleep(60);
+    await check(`${w0} ${id} 一般題`);
+    const gap = await b.ev(`(() => { const bs = [...document.querySelectorAll('#view .keys button')].map((x) => x.getBoundingClientRect()); let m = 99; for (const a of bs) for (const c of bs) if (a !== c && a.left < c.right - 1 && c.left < a.right - 1 && c.top >= a.bottom - 1) m = Math.min(m, c.top - a.bottom); return m; })()`);
+    if (gap < 8) problems.push(`${w0} ${id} 按鍵間距 ${gap}`);
+    if (id === 'short-o') await b.shot(`adv-normal-${w0}`);
+    await b.ev(`document.querySelectorAll('.modes button')[1].click()`); await sleep(60);
+    if (!(await b.ev(`!!document.querySelector('.qwerty')`))) problems.push(`${id} 切換沒進進階`);
+    await check(`${w0} ${id} 切換後進階`);
+    if (id === 'short-o') await b.shot(`adv-switch-${w0}`);
+    await b.ev(`document.querySelectorAll('.modes button')[0].click()`); await sleep(40);
+    if (await b.ev(`!!document.querySelector('.qwerty')`)) problems.push(`${id} 切不回一般`);
+  }
+}
 await b.size(375, 667); await b.ev('localStorage.clear()'); await enter('short-a'); await b.shot('adv-q-375');
 await b.size(320, 568); await enter('long-mix'); await typeWord('barbecuexx'); await check('320 長字');
 if (await b.ev(`document.querySelector('.typed').getBoundingClientRect().height > 50`)) problems.push('320 長字折行'); await b.shot('adv-q-320');
 await b.ev(`document.documentElement.classList.add('zhuyin')`); await sleep(300); console.log('zhuyin 320 overflow x/y', await over()); await b.shot('adv-zy');
-console.log('problems', problems.slice(0, 12), problems.length, '| errors', b.errors.filter((e) => !String(e).includes('chrome-extension')).slice(0, 3));
+console.log('problems', problems, problems.length, '| errors', b.errors.filter((e) => !String(e).includes('chrome-extension')).slice(0, 3));
 b.close();
 process.exit(problems.length ? 1 : 0);

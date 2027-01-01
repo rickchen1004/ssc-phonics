@@ -57,7 +57,7 @@ export function Quiz({ lesson, list, say, error, onRestart, onCrown }: {
       <Stars no={no} got={got} />
       {q.mode === 'free' ? (
         <>
-          <p className="label"><Z>聽聽看，拼出整個字</Z></p>
+          <p className="sr">聽聽看，拼出整個字</p>
           <FreeQuestion key={no} lesson={lesson} word={q.word} say={say} error={error} onSolved={solved}>{nextButton}</FreeQuestion>
         </>
       ) : (

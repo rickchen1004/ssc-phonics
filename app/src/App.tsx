@@ -53,7 +53,7 @@ export function App() {
         {route.page === 'cover' && <Cover zhuyin={zhuyin} toggleZhuyin={toggleZhuyin} onStart={() => go('toc')} />}
         {route.page === 'toc' && <Toc done={done} crowns={crowns} zhuyin={zhuyin} toggleZhuyin={toggleZhuyin} onCover={() => go('cover')} onOpen={open} />}
         {route.page === 'lesson' && (
-          <LessonPage id={route.id} done={done.has(route.id)} zhuyin={zhuyin} toggleZhuyin={toggleZhuyin}
+          <LessonPage id={route.id} done={done.has(route.id)} crowned={crowns.has(route.id)} zhuyin={zhuyin} toggleZhuyin={toggleZhuyin}
             onCrown={() => crown(route.id)} toggleDone={() => toggleDone(route.id)} onToc={() => go('toc')} onOpen={open} />
         )}
       </main>

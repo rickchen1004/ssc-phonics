@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Z } from '../components/Z';
+import { Crown } from '../shell/icons';
 import { play, preload } from '../lib/audio';
 import { findWord, pick, type Lesson } from '../lib/lesson';
 import { Quiz } from '../quiz/Quiz';
@@ -25,7 +26,7 @@ function nextWord(lesson: Lesson, current: string) {
   return w;
 }
 
-export function LessonView({ lesson, onCrown }: { lesson: Lesson; onCrown: () => void }) {
+export function LessonView({ lesson, crowned, onCrown }: { lesson: Lesson; crowned: boolean; onCrown: () => void }) {
   const [screen, setScreen] = useState<Screen>({ tab: 0, run: 0 });
   const [word, setWord] = useState(() => startWord(lesson));
   const [error, setError] = useState('');
@@ -55,6 +56,7 @@ export function LessonView({ lesson, onCrown }: { lesson: Lesson; onCrown: () =>
     say(list[0].word);
   };
 
+  const advanced = screen.tab === 2 && screen.list[0].mode === 'free';
   const tabs = ['聽一聽', isMix ? '選母音' : '拼一拼', '挑戰'];
   const build = screen.tab === 1 && !isMix;
 
@@ -66,7 +68,15 @@ export function LessonView({ lesson, onCrown }: { lesson: Lesson; onCrown: () =>
           <button key={t} type="button" aria-pressed={screen.tab === i} onClick={() => open(i)}><b>{i + 1}</b><Z>{t}</Z></button>
         ))}
       </nav>
-      <div id="view" className={build ? 'build' : undefined} key={screen.run}>
+      <div id="view" className={build ? 'build' : screen.tab === 2 ? 'challenge' : undefined} key={screen.run}>
+        {screen.tab === 2 && (
+          <div className="modes" role="group" aria-label="挑戰難度">
+            <button type="button" aria-pressed={!advanced} onClick={() => advanced && challenge(false)}><Z>一般挑戰</Z></button>
+            <button type="button" aria-pressed={advanced} onClick={() => !advanced && challenge(true)}>
+              <Z>進階挑戰</Z>{crowned && <><Crown /><span className="sr">已拿到皇冠</span></>}
+            </button>
+          </div>
+        )}
         {screen.tab === 0 && <Listen lesson={lesson} say={say} error={error} onNext={() => open(1)} />}
         {screen.tab === 1 && lesson.kind === 'short' && <ShortBuild lesson={lesson} word={word} say={say} error={error} onPick={choose} onNext={() => open(2)} />}
         {screen.tab === 1 && lesson.kind === 'long' && <LongBuild lesson={lesson} word={word} say={say} error={error} onPick={choose} onNext={() => open(2)} />}
