@@ -36,3 +36,31 @@ html body .book #cover .zybtn{min-height:44px;min-width:44px}
 /* 注音模式：課名不截斷，可以換行；小手機的分頁按鈕拿掉數字 */
 html.zhuyin .bar h2{white-space:normal;overflow:visible;line-height:1.5}
 @media(max-width:360px){html.zhuyin .book .lesson-root #tabs button b{display:none}}
+
+/* ===== 進階挑戰 ===== */
+.les .crown{flex:none;display:grid;place-items:center;color:var(--sun)}
+.les .crown .ic{width:26px;height:26px}
+.lesson-root .crown-note{font-weight:800;color:var(--v)}
+.lesson-root .done ~ #n{display:grid;gap:.6rem}
+.lesson-root .card.free{min-height:5.5rem;padding:.4rem 3.9rem}
+.lesson-root .typed{display:block;font:800 2.4rem/1.3 "Baloo 2",system-ui,sans-serif;letter-spacing:.06em;min-height:1.3em;overflow-wrap:anywhere}
+.lesson-root .caret{display:inline-block;width:3px;height:.9em;margin-left:3px;background:var(--pri);vertical-align:-.1em;animation:caret 1s steps(2,start) infinite}
+@keyframes caret{to{visibility:hidden}}
+.lesson-root .card.free .say{top:50%;margin-top:-26px}
+/* 10 個鍵一排：寬度只能到 28–34px，高度維持 44px */
+.qwerty{display:grid;gap:8px;margin:0 -4px}
+.qrow{display:flex;justify-content:center;gap:4px}
+html body .lesson-root #view .qrow button{flex:1 1 0;min-width:0;max-width:40px;min-height:44px;padding:0;font-size:1.3rem;border-width:2px;border-radius:10px;box-shadow:0 3px 0 var(--line)}
+html body .lesson-root #view .qrow button.erase{max-width:60px;flex-grow:1.6;background:var(--c2);color:#2f342a}
+html body .lesson-root #view .submit{min-height:44px}
+html body .lesson-root #view .submit:disabled{opacity:.4}
+@container lesson (max-height:450px){
+  .lesson-root .card.free{min-height:4rem;padding:.15rem 3.6rem}
+  .lesson-root .typed{font-size:1.9rem}
+  .qwerty{gap:5px}
+  html body .lesson-root #view .qrow button{min-height:38px}
+  html body .lesson-root #view .submit{min-height:40px}
+  .lesson-root .done svg.mascot{width:90px;height:90px}
+}
+.lesson-root .typed.long{font-size:1.7rem;letter-spacing:.02em}
+@container lesson (max-height:450px){.lesson-root .typed.long{font-size:1.4rem}}

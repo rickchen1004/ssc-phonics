@@ -6,7 +6,7 @@
 - `npm run build && npm run preview`：正式版本預覽（port 4173）
 - `npm run check`：檢查單字資料和音檔對得上（build 會自動跑）
 - `npm run zhuyin`：改了中文後重做注音表
-- `node scripts/site.mjs`、`node scripts/long-mix.mjs`：預覽開著時的自動檢查
+- `node scripts/site.mjs`、`node scripts/long-mix.mjs`、`node scripts/advanced.mjs`：預覽開著時的自動檢查
 - `node scripts/quiz.mjs`：檢查出題（組成、不重複、機率平均）
 
 ## 離線使用

@@ -3,7 +3,7 @@ import { Z } from '../components/Z';
 import { play, preload } from '../lib/audio';
 import { findWord, pick, type Lesson } from '../lib/lesson';
 import { Quiz } from '../quiz/Quiz';
-import { makeQuestions, VOWELS, wordsOfVowel, type Question } from '../quiz/questions';
+import { makeAdvanced, makeQuestions, VOWELS, wordsOfVowel, type Question } from '../quiz/questions';
 import { Listen } from './Listen';
 import { LongBuild } from './LongBuild';
 import { PickVowel } from './PickVowel';
@@ -25,7 +25,7 @@ function nextWord(lesson: Lesson, current: string) {
   return w;
 }
 
-export function LessonView({ lesson }: { lesson: Lesson }) {
+export function LessonView({ lesson, onCrown }: { lesson: Lesson; onCrown: () => void }) {
   const [screen, setScreen] = useState<Screen>({ tab: 0, run: 0 });
   const [word, setWord] = useState(() => startWord(lesson));
   const [error, setError] = useState('');
@@ -45,8 +45,13 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
       choose(nextWord(lesson, word));
       return setScreen({ tab: 1, run });
     }
-    const list = makeQuestions(lesson);
-    setScreen({ tab: 2, run, list });
+    challenge(false);
+  };
+
+  const challenge = (advanced: boolean) => {
+    setError('');
+    const list = advanced ? makeAdvanced(lesson) : makeQuestions(lesson);
+    setScreen({ tab: 2, run: screen.run + 1, list });
     say(list[0].word);
   };
 
@@ -68,7 +73,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         {screen.tab === 1 && (lesson.kind === 'short-mix' || lesson.kind === 'long-mix') && (
           <PickVowel key={word} lesson={lesson} word={word} say={say} error={error} onAgain={() => choose(nextWord(lesson, word))} onNext={() => open(2)} />
         )}
-        {screen.tab === 2 && <Quiz lesson={lesson} list={screen.list} say={say} error={error} onRestart={() => open(2)} />}
+        {screen.tab === 2 && <Quiz lesson={lesson} list={screen.list} say={say} error={error} onRestart={challenge} onCrown={onCrown} />}
       </div>
     </div>
   );

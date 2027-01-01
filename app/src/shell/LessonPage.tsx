@@ -5,8 +5,8 @@ import { LessonView } from '../lesson/LessonView';
 import { Back, Forward, Star } from './icons';
 import { ZhuyinButton } from './ZhuyinButton';
 
-export function LessonPage({ id, done, zhuyin, toggleZhuyin, toggleDone, onToc, onOpen }: {
-  id: string; done: boolean; zhuyin: boolean; toggleZhuyin: () => void; toggleDone: () => void; onToc: () => void; onOpen: (id: string) => void;
+export function LessonPage({ id, done, zhuyin, toggleZhuyin, toggleDone, onToc, onOpen, onCrown }: {
+  id: string; done: boolean; onCrown: () => void; zhuyin: boolean; toggleZhuyin: () => void; toggleDone: () => void; onToc: () => void; onOpen: (id: string) => void;
 }) {
   const i = OPEN.findIndex((l) => l.id === id);
   const entry = OPEN[i];
@@ -19,7 +19,7 @@ export function LessonPage({ id, done, zhuyin, toggleZhuyin, toggleDone, onToc, 
         <ZhuyinButton on={zhuyin} toggle={toggleZhuyin} />
         <img className="mark" src={`${import.meta.env.BASE_URL}logo-mark.png`} alt="SSC Academy" />
       </div>
-      <div className="host"><LessonView key={id} lesson={LESSONS[id]} /></div>
+      <div className="host"><LessonView key={id} lesson={LESSONS[id]} onCrown={onCrown} /></div>
       <nav className="foot" aria-label="換課">
         <button className="btn side" type="button" aria-label="上一課" disabled={i === 0} onClick={() => onOpen(OPEN[i - 1].id)}><Back /></button>
         <button id="finish" className={done ? 'btn go finished' : 'btn hot go'} type="button" onClick={toggleDone}>

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { confetti } from './lib/confetti';
-import { loadDone, saveDone } from './lib/progress';
+import { loadCrowns, loadDone, saveCrowns, saveDone } from './lib/progress';
 import { Cover } from './shell/Cover';
 import { LessonPage } from './shell/LessonPage';
 import { Toc } from './shell/Toc';
@@ -12,6 +12,12 @@ export function App() {
   const [route, go] = useRoute();
   const [zhuyin, setZhuyin] = useState(readZhuyin);
   const [done, setDone] = useState(loadDone);
+  const [crowns, setCrowns] = useState(loadCrowns);
+  const crown = (id: string) => {
+    const next = new Set(crowns).add(id);
+    saveCrowns(next);
+    setCrowns(next);
+  };
   const toggleZhuyin = () => setZhuyin((z) => !z);
   const open = (id: string) => go(`lesson/${id}`);
 
@@ -45,10 +51,10 @@ export function App() {
       <i className="blob b1" /><i className="blob b2" /><i className="blob b3" /><i className="blob b4" />
       <main className="book">
         {route.page === 'cover' && <Cover zhuyin={zhuyin} toggleZhuyin={toggleZhuyin} onStart={() => go('toc')} />}
-        {route.page === 'toc' && <Toc done={done} zhuyin={zhuyin} toggleZhuyin={toggleZhuyin} onCover={() => go('cover')} onOpen={open} />}
+        {route.page === 'toc' && <Toc done={done} crowns={crowns} zhuyin={zhuyin} toggleZhuyin={toggleZhuyin} onCover={() => go('cover')} onOpen={open} />}
         {route.page === 'lesson' && (
           <LessonPage id={route.id} done={done.has(route.id)} zhuyin={zhuyin} toggleZhuyin={toggleZhuyin}
-            toggleDone={() => toggleDone(route.id)} onToc={() => go('toc')} onOpen={open} />
+            onCrown={() => crown(route.id)} toggleDone={() => toggleDone(route.id)} onToc={() => go('toc')} onOpen={open} />
         )}
       </main>
     </div>

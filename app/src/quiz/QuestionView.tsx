@@ -12,7 +12,7 @@ const fresh: Turn = { solved: false, typed: [], misses: 0, shake: false, tried: 
  * 每題用不同的 key 掛載，狀態就會重來。
  */
 export function QuestionView({ lesson, q, typeKeys, say, error, message, onSolved, children }: {
-  lesson: Lesson; q: Question; typeKeys: string[]; say: (w: string) => void; error: string;
+  lesson: Lesson; q: Exclude<Question, { mode: 'free' }>; typeKeys: string[]; say: (w: string) => void; error: string;
   /** 答對時的訊息 */
   message: (misses: number) => string;
   onSolved?: (firstTry: boolean) => void;

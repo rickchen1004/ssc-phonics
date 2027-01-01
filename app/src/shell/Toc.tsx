@@ -1,14 +1,14 @@
 import { useEffect, useRef, type CSSProperties } from 'react';
 import { Z } from '../components/Z';
 import { CHAPTERS, OPEN } from '../data/chapters';
-import { Home, Lock, Play, Star } from './icons';
+import { Crown, Home, Lock, Play, Star } from './icons';
 import { mascot, MOUTH } from './mascot';
 import { ZhuyinButton } from './ZhuyinButton';
 
 const TOTAL = CHAPTERS.reduce((n, c) => n + c.lessons.length, 0);
 
-export function Toc({ done, zhuyin, toggleZhuyin, onCover, onOpen }: {
-  done: Set<string>; zhuyin: boolean; toggleZhuyin: () => void; onCover: () => void; onOpen: (id: string) => void;
+export function Toc({ done, crowns, zhuyin, toggleZhuyin, onCover, onOpen }: {
+  done: Set<string>; crowns: Set<string>; zhuyin: boolean; toggleZhuyin: () => void; onCover: () => void; onOpen: (id: string) => void;
 }) {
   const n = OPEN.filter((l) => done.has(l.id)).length;
   const say = n === 0 ? '點亮粉紅色的那一課，開始吧！' : n < OPEN.length ? '太棒了，繼續拿星星！' : '全部完成！下一章還在製作中。';
@@ -56,6 +56,7 @@ export function Toc({ done, zhuyin, toggleZhuyin, onCover, onOpen }: {
                       <span className="nm"><Z>{l.name}</Z>{l.sound && <> <i>{l.sound}</i></>}</span>
                       <span className="dots" />
                       <span className="pg">p.{page++}</span>
+                      {l.id && crowns.has(l.id) && <span className="crown"><Crown /><span className="sr">進階挑戰過關</span></span>}
                       <span className="st">
                         {finished ? <><Star /><span className="sr">已完成</span></> : open ? <><Play /><span className="sr">開始</span></> : <><Lock /><span className="sr">製作中</span></>}
                       </span>

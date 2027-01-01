@@ -1,4 +1,5 @@
 import { draw } from '../lib/draw';
+import { HOMOPHONES } from './homophones';
 import { findWord, mix, pick, type Lesson, type LongLesson, type MixLesson } from '../lib/lesson';
 
 export const VOWELS = ['a', 'e', 'i', 'o', 'u'];
@@ -7,8 +8,10 @@ export const VOWELS = ['a', 'e', 'i', 'o', 'u'];
  * 一題挑戰：
  * - type：按字母填格子，填滿後對答案（填字母、整字拼寫）
  * - choose：按一次就判定，答錯的選項停用（長短音、選拼法、選母音）
+ * - free：進階挑戰，只聽聲音、用完整鍵盤拼整個字
  */
 export type Question =
+  | { mode: 'free'; word: string }
   | { mode: 'type'; word: string; label: string; holes: number[]; keys: () => string[]; hint: boolean; replay: boolean }
   | { mode: 'choose'; word: string; label: string; choices: string[]; answer: string; layout: 'pair' | 'pat' | 'vowel'; wrong: string };
 
@@ -27,7 +30,7 @@ function twelveKeys(w: string, vowels: string[]) {
   return [...base, ...extra].sort();
 }
 
-export const vowelQuestion = (lesson: MixLesson, word: string): Question => ({
+export const vowelQuestion = (lesson: MixLesson, word: string): Exclude<Question, { mode: 'free' }> => ({
   mode: 'choose', word, layout: 'vowel', choices: VOWELS, answer: lesson.vowelOf[word], wrong: '再聽一次。',
   label: lesson.kind === 'short-mix' ? '聽聽看，中間是哪個母音？' : '聽聽看，是哪個長母音？',
 });
@@ -85,4 +88,18 @@ export function makeQuestions(lesson: Lesson): Question[] {
         label: long ? '看圖、聽聲音，拼出整個字' : '按喇叭聽，拼出整個字',
         keys: () => long ? twelveKeys(findWord(lesson, word).word, VOWELS) : shortMixKeys(word),
       });
+}
+
+/** 進階挑戰可以出的字：本課（大挑戰則是整章）的字，排除同音字 */
+export function advancedPool(lesson: Lesson): string[] {
+  const words = lesson.kind === 'long' ? Object.keys(lesson.pat) : lesson.words.map((w) => w.word);
+  return words.filter((w) => !HOMOPHONES.has(w));
+}
+
+export function makeAdvanced(lesson: Lesson): Question[] {
+  const pool = advancedPool(lesson);
+  const words = lesson.kind === 'short-mix' || lesson.kind === 'long-mix'
+    ? mix(VOWELS).map((v) => draw(`${lesson.id}:adv:${v}`, pool.filter((w) => lesson.vowelOf[w] === v))[0])
+    : draw(`${lesson.id}:adv`, pool, 5);
+  return words.map((word) => ({ mode: 'free', word }));
 }
