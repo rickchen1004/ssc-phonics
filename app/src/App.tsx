@@ -25,7 +25,7 @@ export function App() {
   useEffect(() => {
     const heading = document.querySelector<HTMLElement>('.page [tabindex="-1"]');
     const title = heading?.dataset.title;
-    document.title = title ? `${title}｜SSC ReadUp` : 'SSC ReadUp';
+    document.title = title ? `${title}｜SSC Phonics` : 'SSC Phonics';
     if (first.current) first.current = false;
     else heading?.focus({ preventScroll: true });
   }, [page]);
